@@ -29,3 +29,35 @@ a:hover {
 ul {
     padding-left: 20px;
 }
+.cartes {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.carte {
+    flex: 1 1 250px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.carte h3 {
+    margin-top: 0;
+}
+
+.competences {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+}
+
+.competences li {
+    background-color: #1a5fb4;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
