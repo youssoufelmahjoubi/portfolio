@@ -101,3 +101,34 @@ nav a {
         font-size: 1.6rem;
     }
 }
+button {
+    cursor: pointer;
+    padding: 6px 12px;
+    border: 1px solid #1a5fb4;
+    border-radius: 6px;
+    background-color: white;
+    color: #1a5fb4;
+}
+
+body.sombre {
+    background-color: #1e1e1e;
+    color: #eee;
+}
+
+body.sombre h1,
+body.sombre a {
+    color: #78aeed;
+}
+
+body.sombre h2 {
+    border-bottom-color: #78aeed;
+}
+
+body.sombre header {
+    border-bottom-color: #444;
+}
+
+body.sombre .carte {
+    background-color: #2b2b2b;
+    border-color: #444;
+}
