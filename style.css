@@ -61,3 +61,43 @@ ul {
     padding: 6px 14px;
     border-radius: 20px;
 }
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-weight: bold;
+    color: #1a5fb4;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 16px auto;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+}
